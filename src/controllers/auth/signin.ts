@@ -1,5 +1,5 @@
 import { Request, Response } from "express";
-import { userService } from "../services/authService";
+import { userService } from "../../services/authService";
 
 export const signinController = async (req: Request, res: Response) => {
   try {

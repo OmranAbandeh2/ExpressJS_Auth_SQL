@@ -1,4 +1,3 @@
-// services/userService.ts
 import bcrypt from "bcrypt";
 import { queryDatabase } from "../db/dbConfig";
 import { ResultSetHeader, RowDataPacket } from "mysql2";

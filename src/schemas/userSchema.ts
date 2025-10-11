@@ -19,7 +19,7 @@ const emailSchema = z
   .string()
   .email("Invalid email format")
   .toLowerCase()
-  .openapi({ example: "omran@example.com" });
+  .openapi({ example: "test@example.com" });
 
 // Name validation schema
 const firstNameSchema = z

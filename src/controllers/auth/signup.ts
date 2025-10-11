@@ -1,7 +1,7 @@
 // controllers/signupController.ts
 import { Request, Response } from "express";
-import { SignupInput, signupSchema } from "../schemas/userSchema";
-import { userService } from "../services/authService";
+import { SignupInput, signupSchema } from "../../schemas/userSchema";
+import { userService } from "../../services/authService";
 
 export const signupController = async (req: Request, res: Response) => {
   try {
